@@ -1,0 +1,6 @@
+requirements.txt ──┐
+Pipfile.lock ──────┤
+pyproject.toml ────┤──▶ DepSweep ──▶ 📊 Prioritized Upgrade Report
+setup.cfg ─────────┘       │
+                           ├── PyPI API (latest versions)
+                           └── OSV Database (known vulnerabilities)
